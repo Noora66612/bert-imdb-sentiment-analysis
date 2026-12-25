@@ -12,10 +12,10 @@ This project implements a binary sentiment classification system (**Positive** v
 The model is trained on the **IMDB Large Movie Review Dataset**.
 - **Source**: [Hugging Face Datasets](https://huggingface.co/datasets/imdb)
 - **Content**: 50,000 highly polar movie reviews.
-- **Split Strategy** (Stratified):
-    - **Train**: 80% (20,000 samples)
-    - **Validation**: 10% (2,500 samples)
-    - **Test**: 10% (2,500 samples)
+- **Split Strategy**: 80% / 10% / 10% split, then a random sample drawn from each part to keep training fast:
+    - **Train**: 4,000 samples (from 40,000)
+    - **Validation**: 500 samples (from 5,000)
+    - **Test**: 500 samples (from 5,000)
 - **Preprocessing**: Dynamic tokenization with padding/truncation (max length 512).
 
 ## Methodology
